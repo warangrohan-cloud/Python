@@ -1,0 +1,13 @@
+product_name = str('Watch')
+brand = str('Casio')
+price = float(3000)
+stock = int(100)
+rating = float(4.8)
+in_stock = bool(True)
+
+print("Product :", product_name, type(product_name))
+print("Brand :", brand, type(brand))
+print("Price :", price, type(price))
+print("Stock :", stock, type(stock))
+print("Rating :", rating, type(rating))
+print("In Stock :", in_stock, type(in_stock))
